@@ -1,0 +1,10 @@
+# Raw dataset
+data/creditcard.csv
+
+# Local SQLite database
+db/fraud.db
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,4 @@
+amount_bucket,bucket_order,total_transactions,fraud_transactions,fraud_rate_pct,total_amount,fraud_amount,fraud_amount_capture_pct
+Low,1,189704,305,0.1608,2679438.23,2023.93,3.37
+Medium,2,66266,102,0.1539,6759667.61,11138.15,18.52
+High,3,28837,85,0.2948,15723484.17,46965.89,78.11

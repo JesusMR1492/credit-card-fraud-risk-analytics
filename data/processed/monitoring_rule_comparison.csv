@@ -1,0 +1,4 @@
+rule_name,rule_order,triggered_transactions,true_positive_transactions,false_positive_transactions,trigger_rate_pct,precision_pct,detection_rate_pct,fraud_amount_captured,fraud_amount_capture_pct
+"Rule 1 - Amount > 500",1,9142,35,9107,3.21,0.38,7.11,31194.9,51.88
+"Rule 2 - Hour 02-05",2,12019,108,11911,4.22,0.9,21.95,7716.76,12.83
+"Rule 3 - Amount > 500 + Hour 02-05",3,209,4,205,0.07,1.91,0.81,4366.41,7.26
